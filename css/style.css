@@ -612,3 +612,20 @@ em{font-style:italic;color:var(--ouro-escuro)}
 .colagem-unica .c-a{grid-row:auto;grid-column:auto}
 @media (max-width:760px){.colagem-unica{grid-template-rows:380px;min-height:0}}
 .lista .larga{grid-column:1 / -1;border-right:0}
+
+/* página Direito Previdenciário */
+.abertura-interna .lead + .lead{margin-top:18px}
+.lista-num .num{display:block;font-family:var(--serif);font-size:18px;line-height:1;color:var(--ouro);margin-bottom:12px}
+.para-quem{font-family:var(--serif);font-size:clamp(24px,2.3vw,33px);line-height:1.35;margin:8px 0 0}
+.destaque-direitos .quadro{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;padding:64px;border:1px solid rgba(196,160,106,.45);background:radial-gradient(ellipse 80% 100% at 0% 0%,#33291F 0%,rgba(51,41,31,0) 75%)}
+.destaque-direitos h2{font-size:clamp(34px,3.6vw,52px);margin:0}
+.destaque-direitos p{color:var(--tinta-2);margin:0 0 16px}
+.destaque-direitos .acoes{margin-top:30px}
+.foto-ellen{object-position:10% 50%}
+.perfil-curto{align-items:center}
+.perfil-curto .cargo{margin-bottom:34px;line-height:1.9}
+.perfil-curto .dados a{text-decoration:none}
+.perfil-curto .dados a:hover{color:var(--ouro)}
+.chamada-texto{max-width:620px;margin:0 auto 34px;color:var(--tinta-2)}
+@media (max-width:1080px){.destaque-direitos .quadro{grid-template-columns:1fr;gap:32px;padding:44px}}
+@media (max-width:760px){.destaque-direitos .quadro{padding:30px 22px}.destaque-direitos .btn,.chamada-area .btn{text-align:center;letter-spacing:.14em}}
